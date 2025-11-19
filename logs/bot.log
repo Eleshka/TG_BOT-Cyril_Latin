@@ -1,0 +1,30 @@
+2025-11-19 09:03:33,416 - FIO_Bot - INFO - === Бот запущен ===
+2025-11-19 09:03:33,417 - aiogram.dispatcher - INFO - Start polling
+2025-11-19 09:03:33,716 - aiogram.dispatcher - INFO - Run polling for bot @FIO_Cyril_Latin_bot id=8517054889 - 'FIO_Cyril_Latin'
+2025-11-19 09:04:09,210 - FIO_Bot - INFO - START: Елена (ID: 1056528805) запустил бота
+2025-11-19 09:04:09,667 - aiogram.event - INFO - Update id=288963151 is handled. Duration 457 ms by bot id=8517054889
+2025-11-19 09:04:34,786 - FIO_Bot - INFO - INCOMING: Елена (ID: 1056528805) отправил: 'Полякова Любовь Анатольевна'
+2025-11-19 09:04:34,787 - FIO_Bot - INFO - TRANSLITERATION: 'Полякова Любовь Анатольевна' -> 'Poliakova Liubov Anatolevna' для пользователя Елена
+2025-11-19 09:04:34,903 - aiogram.event - INFO - Update id=288963152 is handled. Duration 117 ms by bot id=8517054889
+2025-11-19 09:05:14,806 - FIO_Bot - INFO - INCOMING: Елена (ID: 1056528805) отправил: 'Комаров комар щукович'
+2025-11-19 09:05:14,807 - FIO_Bot - INFO - TRANSLITERATION: 'Комаров комар щукович' -> 'Komarov Komar Shchukovich' для пользователя Елена
+2025-11-19 09:05:15,081 - aiogram.event - INFO - Update id=288963153 is handled. Duration 274 ms by bot id=8517054889
+2025-11-19 09:31:03,258 - aiogram.dispatcher - WARNING - Received SIGINT signal
+2025-11-19 09:31:03,259 - aiogram.dispatcher - INFO - Polling stopped for bot @FIO_Cyril_Latin_bot id=8517054889 - 'FIO_Cyril_Latin'
+2025-11-19 09:31:03,259 - aiogram.dispatcher - INFO - Polling stopped
+2025-11-19 09:31:03,513 - FIO_Bot - INFO - === Бот остановлен ===
+2025-11-19 09:31:07,390 - Cyr_Lat - INFO - === Бот запущен ===
+2025-11-19 09:31:07,391 - aiogram.dispatcher - INFO - Start polling
+2025-11-19 09:31:08,272 - aiogram.dispatcher - INFO - Run polling for bot @FIO_Cyril_Latin_bot id=8517054889 - 'FIO_Cyril_Latin'
+2025-11-19 09:42:59,324 - aiogram.dispatcher - WARNING - Received SIGINT signal
+2025-11-19 09:42:59,325 - aiogram.dispatcher - INFO - Polling stopped for bot @FIO_Cyril_Latin_bot id=8517054889 - 'FIO_Cyril_Latin'
+2025-11-19 09:42:59,326 - aiogram.dispatcher - INFO - Polling stopped
+2025-11-19 09:42:59,578 - Cyr_Lat - INFO - === Бот остановлен ===
+2025-11-19 09:43:03,023 - Cyr_Lat - INFO - === Бот запущен ===
+2025-11-19 09:43:03,024 - aiogram.dispatcher - INFO - Start polling
+2025-11-19 09:43:03,616 - aiogram.dispatcher - INFO - Run polling for bot @FIO_Cyril_Latin_bot id=8517054889 - 'FIO_Cyril_Latin'
+2025-11-19 09:43:08,559 - Cyr_Lat - INFO - START: Елена (ID: 1056528805) запустил бота
+2025-11-19 09:43:08,980 - aiogram.event - INFO - Update id=288963154 is handled. Duration 421 ms by bot id=8517054889
+2025-11-19 09:43:37,043 - Cyr_Lat - INFO - INCOMING: Елена (ID: 1056528805) отправил: 'Щука щучка щуковна'
+2025-11-19 09:43:37,043 - Cyr_Lat - INFO - TRANSLITERATION: 'Щука щучка щуковна' -> 'Shchuka Shchuchka Shchukovna' для пользователя Елена
+2025-11-19 09:43:37,203 - aiogram.event - INFO - Update id=288963155 is handled. Duration 160 ms by bot id=8517054889
